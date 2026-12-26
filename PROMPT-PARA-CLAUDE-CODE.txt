@@ -1,0 +1,31 @@
+Este es el código actual y completo de mi press kit de DJ MOAV. El archivo principal es index.html y todas las imágenes están en la carpeta assets. Ya tengo cuenta y login hechos en GitHub y en Vercel.
+
+Quiero que hagas esto, en este orden:
+
+1. Comprueba primero que index.html abre correctamente en local, con todas las imágenes de assets cargando y sin errores. Si algo falla, arréglalo sin cambiar el diseño ni el contenido.
+
+2. No rehagas la web desde cero. No cambies diseño, textos, biografía, foto, logos, géneros, actuaciones, sesiones, vídeos, TNTCORE, rider, hospitality, prensa ni contacto sin que te lo pida expresamente. La foto principal debe quedar completa, con su fondo y solo los bordes difuminados. No debe haber logo pequeño en la esquina superior y el logo grande de la portada debe conservarse completo.
+
+3. Crea un repositorio nuevo en mi GitHub para este proyecto y sube todo el código. Si necesitas que yo autorice algo en GitHub, dime exactamente qué botón pulsar, paso a paso y en español sencillo.
+
+4. Despliega el proyecto en Vercel usando ese repositorio de GitHub, con el plan gratuito y subdominio .vercel.app. No quiero pagar dominio. El nombre del proyecto debe ser moav si está disponible; si no, propón la alternativa más corta posible antes de desplegar.
+
+5. Añade una zona privada de administración con login y contraseña, solo para mí, donde pueda editar sin tocar código:
+   - biografía y textos principales
+   - géneros
+   - próximas actuaciones y salas
+   - sesiones de SoundCloud: añadir, quitar y cambiar enlace, título, estilo y portada
+   - vídeos
+   - rider y hospitality
+   - datos de contacto
+   Los cambios guardados en esa zona privada deben verse en la web pública sin tener que volver a desplegar manualmente. Usa una base de datos gratuita compatible con Vercel y explícame dónde quedan guardados los datos.
+
+6. La contraseña de administración no debe estar escrita en el código público. Usa variables de entorno de Vercel y dime exactamente qué tengo que crear yo en Vercel, con nombres claros. No me pidas que te pegue contraseñas en el chat.
+
+7. Cuando termines, dame:
+   - la URL pública .vercel.app
+   - la URL de la zona privada de login
+   - qué he de hacer yo, paso a paso, si queda algún paso manual en GitHub o Vercel
+   - cómo edito después una sesión de SoundCloud desde la zona privada
+
+Trabaja paso a paso, verifica cada parte antes de seguir y no des por hecho que algo funciona sin comprobarlo. Si te bloqueas, dime el error exacto y la solución más simple.
